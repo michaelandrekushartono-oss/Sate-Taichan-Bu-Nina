@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sate Taichan Edan Bu Nina | Sendowo Yogyakarta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand">
+        SATE TAICHAN <span>EDAN BU NINA</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#menu">Menu</a>
+        <a href="#ulasan">Ulasan</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="https://wa.me/6282136422637?text=Halo%20Sate%20Taichan%20Edan%20Bu%20Nina,%20saya%20mau%20pesan" target="_blank" class="btn-nav">Pesan WA</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SLIDER -->
+  <section id="home" class="hero-slider">
+    <div class="slide active" style="background-image: url('assets/images/hero-1.png');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="badge-hero">Asli Sendowo, Yogyakarta</span>
+        <h1>Pedasnya Bikin Nagih, <span>Nendang Tiap Tusuk!</span></h1>
+        <p>Buka setiap hari pukul 17.00 – 00.00 WIB. Nikmati sate taichan daging tebal &amp; kulit renyah dengan sambal racikan asli Bu Nina.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">Lihat Menu</a>
+          <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20sate%20taichan" target="_blank" class="btn-secondary">Pesan via WA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image: url('assets/images/hero-2.png');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="badge-hero">Daging Segar Setiap Hari</span>
+        <h1>Sambal Rawit Segar &amp; <span>Jeruk Nipis Asli</span></h1>
+        <p>Bebas pilih level pedas sesuai selera kamu. Cocok buat makan malam santai bareng teman atau keluarga.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">Pilih Varian</a>
+          <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20tanya%20pesanan" target="_blank" class="btn-secondary">Chat WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image: url('assets/images/suasana-dalam.png');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="badge-hero">Tempat Makan &amp; Lesehan</span>
+        <h1>Nongkrong Malam Santai <span>di Jl. Persatuan</span></h1>
+        <p>Lokasi strategis dekat kawasan kampus. Tersedia area makan di tempat yang nyaman hingga tengah malam.</p>
+        <div class="hero-actions">
+          <a href="#lokasi" class="btn-primary">Petunjuk Arah</a>
+          <a href="#ulasan" class="btn-secondary">Lihat Ulasan</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn prev" id="prevSlide" aria-label="Slide Sebelumnya">&#10094;</button>
+    <button class="slider-btn next" id="nextSlide" aria-label="Slide Berikutnya">&#10095;</button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- RUNNING MARQUEE ALA F&B MODERN -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Sate Taichan Daging Tebal</span>
+      <span>•</span>
+      <span>Kulit Ayam Renyah &amp; Gurih</span>
+      <span>•</span>
+      <span>Sambal Rawit Ulek Segar</span>
+      <span>•</span>
+      <span>Buka Setiap Hari 17.00 – 00.00 WIB</span>
+      <span>•</span>
+      <span>100% Halal &amp; Terima Pesanan Acara</span>
+      <span>•</span>
+      <span>Sate Taichan Daging Tebal</span>
+      <span>•</span>
+      <span>Kulit Ayam Renyah &amp; Gurih</span>
+      <span>•</span>
+      <span>Sambal Rawit Ulek Segar</span>
+      <span>•</span>
+      <span>Buka Setiap Hari 17.00 – 00.00 WIB</span>
+      <span>•</span>
+      <span>100% Halal &amp; Terima Pesanan Acara</span>
+      <span>•</span>
+    </div>
+  </div>
+
+  <!-- KEUNGGULAN -->
+  <section class="highlights">
+    <div class="container highlights-grid">
+      <div class="highlight-card reveal">
+        <h3>Daging Segar Harian</h3>
+        <p>Potongan dada ayam dan kulit segar yang selalu dibakar hangat saat dipesan.</p>
+      </div>
+      <div class="highlight-card reveal">
+        <h3>Sambal Racikan Asli</h3>
+        <p>Cabai rawit asli ulek segar dengan perasan jeruk nipis yang khas dan gurih.</p>
+      </div>
+      <div class="highlight-card reveal">
+        <h3>Buka Sampai Malam</h3>
+        <p>Siap menemani makan malam hingga tengah malam setiap hari, 17.00 – 00.00 WIB.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION LAYANAN (VARIASI ALA YAMIE PANDA) -->
+  <section id="layanan" class="section section-warm">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pill">Cara Menikmati</span>
+        <h2>Layanan <span>Bu Nina</span></h2>
+        <p>Pesan sesuai kebutuhanmu, mulai dari makan santai di tempat hingga pesanan acara kampus dan kantor.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
+          <h3>Dine-In Sendowo</h3>
+          <p>Nikmati sate taichan hangat langsung di area makan &amp; lesehan Jl. Persatuan.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">02</div>
+          <h3>Takeaway Cepat</h3>
+          <p>Pesan bawa pulang dengan kemasan rapi, sambal dan jeruk nipis terpisah.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">03</div>
+          <h3>Pesan via WhatsApp</h3>
+          <p>Chat admin lebih dulu biar pesananmu langsung disiapkan tanpa antre lama.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">04</div>
+          <h3>Pesanan Acara</h3>
+          <p>Siap melayani porsi besar untuk acara kampus, kumpul teman, atau keluarga.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pill">Menu Andalan</span>
+        <h2>Daftar <span>Menu Kami</span></h2>
+        <p>Pilih menu favoritmu atau buka buku menu lengkap khusus dine-in di bawah.</p>
+      </div>
+
+      <div class="filter-bar reveal">
+  <button class="filter-btn active" data-filter="all">Semua</button>
+  <button class="filter-btn" data-filter="paket">Paket Dine In</button>
+  <button class="filter-btn" data-filter="sate">Sate Taichan</button>
+  <button class="filter-btn" data-filter="pendamping">Pendamping</button>
+</div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- PAKET DINE IN (TANPA FOTO BARU) -->
+<article class="menu-card paket-card reveal" data-category="paket">
+  <div class="paket-banner">
+    <span class="paket-badge">Dine In</span>
+    <span class="paket-price">32K</span>
+  </div>
+  <div class="menu-body">
+    <h3>Paket Hemat Kulit</h3>
+    <p>Sate Taichan Kulit 10 Tusuk + Nasi/Lontong + Es Teh.</p>
+    <div class="menu-footer">
+      <span class="price">Rp 32.000</span>
+      <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20Paket%20Hemat%20Kulit%20(32K)" target="_blank" class="btn-card">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<article class="menu-card paket-card reveal" data-category="paket">
+  <div class="paket-banner">
+    <span class="paket-badge">Dine In</span>
+    <span class="paket-price">32K</span>
+  </div>
+  <div class="menu-body">
+    <h3>Paket Hemat Daging</h3>
+    <p>Sate Taichan Daging 10 Tusuk + Nasi/Lontong + Es Teh.</p>
+    <div class="menu-footer">
+      <span class="price">Rp 32.000</span>
+      <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20Paket%20Hemat%20Daging%20(32K)" target="_blank" class="btn-card">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<article class="menu-card paket-card reveal" data-category="paket">
+  <div class="paket-banner">
+    <span class="paket-badge">Dine In</span>
+    <span class="paket-price">32K</span>
+  </div>
+  <div class="menu-body">
+    <h3>Paket Hemat Mix</h3>
+    <p>Sate Taichan Mix 10 Tusuk + Nasi/Lontong + Es Teh.</p>
+    <div class="menu-footer">
+      <span class="price">Rp 32.000</span>
+      <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20Paket%20Hemat%20Mix%20(32K)" target="_blank" class="btn-card">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<article class="menu-card paket-card reveal" data-category="paket">
+  <div class="paket-banner">
+    <span class="paket-badge">Dine In</span>
+    <span class="paket-price">32K</span>
+  </div>
+  <div class="menu-body">
+    <h3>Paket Hemat Mix Pisah</h3>
+    <p>Sate Taichan Kulit 5 Tusuk + Daging 5 Tusuk + Nasi/Lontong + Es Teh.</p>
+    <div class="menu-footer">
+      <span class="price">Rp 32.000</span>
+      <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20Paket%20Hemat%20Mix%20Pisah%20(32K)" target="_blank" class="btn-card">Pesan</a>
+    </div>
+  </div>
+</article><article class="menu-card reveal" data-category="sate">
+          <div class="menu-img-wrap">
+            <img class="reveal-img" src="assets/images/menu-daging.png" alt="Sate Taichan Daging">
+            <span class="menu-tag">Best Seller</span>
+          </div>
+          <div class="menu-body">
+            <h3>Sate Taichan Daging</h3>
+            <p>Full daging ayam lembut dengan bumbu gurih, sambal rawit pedas, dan jeruk nipis.</p>
+            <div class="menu-footer">
+              <span class="price">Cek Buku Menu</span>
+              <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20Sate%20Taichan%20Daging" target="_blank" class="btn-card">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="sate">
+          <div class="menu-img-wrap">
+            <img class="reveal-img" src="assets/images/menu-kulit.png" alt="Sate Taichan Kulit">
+            <span class="menu-tag">Favorit</span>
+          </div>
+          <div class="menu-body">
+            <h3>Sate Taichan Kulit</h3>
+            <p>Kulit ayam gurih yang renyah di luar dan juicy di dalam, makin nikmat dengan sambal edan.</p>
+            <div class="menu-footer">
+              <span class="price">Cek Buku Menu</span>
+              <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20Sate%20Taichan%20Kulit" target="_blank" class="btn-card">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="pendamping">
+          <div class="menu-img-wrap">
+            <img class="reveal-img" src="assets/images/menu-lontong.png" alt="Lontong">
+          </div>
+          <div class="menu-body">
+            <h3>Lontong</h3>
+            <p>Lontong lembut padat, pas banget jadi teman makan sate taichan dan sambal pedas.</p>
+            <div class="menu-footer">
+              <span class="price">Cek Buku Menu</span>
+              <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20tambah%20Lontong" target="_blank" class="btn-card">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="pendamping">
+          <div class="menu-img-wrap">
+            <img class="reveal-img" src="assets/images/menu-nasi.png" alt="Nasi Putih">
+          </div>
+          <div class="menu-body">
+            <h3>Nasi Putih</h3>
+            <p>Nasi putih hangat pulen untuk porsi makan malam yang makin kenyang dan mantap.</p>
+            <div class="menu-footer">
+              <span class="price">Cek Buku Menu</span>
+              <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20tambah%20Nasi%20Putih" target="_blank" class="btn-card">Pesan</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="book-menu-cta reveal">
+        <button class="btn-primary" id="openMenuModal">Lihat Buku Menu Lengkap</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ULASAN SECTION -->
+  <section id="ulasan" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pill">Social Proof</span>
+        <h2>Kata <span>Pelanggan Kami</span></h2>
+        <p>Ulasan pilihan dari pengunjung Sate Taichan Edan Bu Nina di Google Maps.</p>
+      </div>
+
+      <div class="review-grid">
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Dagingnya tebal dan nggak kering, sambalnya beneran pedas nendang tapi tetap gurih. Wajib coba kalau main ke Sendowo malam-malam!"</p>
+          <span class="reviewer">Pengunjung Google Maps</span>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Sate kulitnya juara banget, renyah dan nggak amis. Porsinya pas buat makan bareng teman habis kuliah."</p>
+          <span class="reviewer">Pengunjung Google Maps</span>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Tempatnya santai, pelayanan cepat, dan jam bukanya sampai tengah malam. Sangat cocok buat kulineran malam di Jogja."</p>
+          <span class="reviewer">Pengunjung Google Maps</span>
+        </div>
+      </div>
+
+      <div class="center-cta reveal">
+        <a href="https://www.google.com/maps/search/?api=1&query=Sate+Taichan+Edan+Bu+Nina+Sendowo+Sleman" target="_blank" class="btn-secondary">Lihat Semua Ulasan di Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOKASI & SUASANA -->
+  <section id="lokasi" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pill">Temukan Kami</span>
+        <h2>Lokasi &amp; <span>Suasana Kedai</span></h2>
+        <p>Datang langsung ke kedai kami di kawasan Sendowo, Sleman, Yogyakarta.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-photos">
+          <div class="location-img-wrap reveal">
+            <img class="reveal-img lokasi-tenda" src="assets/images/lokasi-luar.png" alt="Tampak depan Sate Taichan Edan Bu Nina">
+          </div>
+          <div class="location-img-wrap reveal">
+            <img class="reveal-img" src="assets/images/suasana-dalam.png" alt="Suasana makan di dalam Sate Taichan Edan Bu Nina">
+          </div>
+        </div>
+
+        <div class="location-info reveal">
+          <h3>Sate Taichan Edan Bu Nina</h3>
+          <ul class="info-list">
+            <li><strong>Alamat:</strong> Jl. Persatuan, Sendowo, Sinduadi, Kec. Mlati, Kabupaten Sleman, DIY 55281</li>
+            <li><strong>Jam Buka:</strong> Setiap hari, 17.00 – 00.00 WIB</li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/6282136422637" target="_blank">+62 821-3642-2637</a></li>
+            <li><strong>Instagram:</strong> <a href="https://www.instagram.com/taichanedan_bunina/" target="_blank">@taichanedan_bunina</a></li>
+          </ul>
+
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps?q=Sate+Taichan+Edan+Bu+Nina+Sendowo+Sleman&output=embed"
+              width="100%"
+              height="240"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Sate+Taichan+Edan+Bu+Nina+Sendowo+Sleman" target="_blank" class="btn-primary full-btn">Buka Petunjuk Arah di Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">SATE TAICHAN <span>EDAN BU NINA</span></div>
+        <p class="footer-desc">Kuliner sate taichan pedas malam hari di Sendowo, Yogyakarta. Tersedia makan di tempat dan pesan bawa pulang.</p>
+      </div>
+      <div>
+        <h4>Jam Operasional</h4>
+        <p>Setiap Hari: 17.00 – 00.00 WIB</p>
+        <p class="footer-badges">✓ 100% Halal &nbsp;|&nbsp; ✓ Terima Pesanan Acara</p>
+      </div>
+      <div>
+        <h4>Kontak Cepat</h4>
+        <p><a href="https://wa.me/6282136422637" target="_blank">WhatsApp: +62 821-3642-2637</a></p>
+        <p><a href="https://www.instagram.com/taichanedan_bunina/" target="_blank">Instagram: @taichanedan_bunina</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sate Taichan Edan Bu Nina. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/6282136422637?text=Halo%20Bu%20Nina,%20saya%20mau%20pesan%20sate%20taichan" target="_blank" class="floating-wa" aria-label="Chat WhatsApp">
+    Chat WA
+  </a>
+
+  <!-- MODAL BUKU MENU -->
+  <div class="modal" id="menuModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeMenuModal" aria-label="Tutup">&times;</button>
+      <h3>Daftar Menu Lengkap</h3>
+      <div class="modal-images">
+        <img src="assets/images/menu-dine-in.png" alt="Menu Khusus Dine In">
+        <img src="assets/images/menu-list.png" alt="Daftar Menu Sate Taichan Edan Bu Nina">
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
