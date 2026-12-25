@@ -1351,3 +1351,20 @@ img {
     font-size: 0.85rem;
   }
 }
+
+/* 1. Gelapkan sedikit overlay Hero agar teks makin jelas */
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(20, 20, 20, 0.78) 0%,
+      rgba(20, 20, 20, 0.72) 100%
+    );
+  }
+
+  /* 2. Perkecil tombol Chat WA di HP agar tidak menutupi teks */
+  .floating-wa {
+    right: 12px;
+    bottom: 12px;
+    padding: 8px 14px;
+    font-size: 0.78rem;
+  }
